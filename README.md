@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # 🌌 NightTech — Gaming Laptop Store & Tier List Catalog
 
 A dark-blue themed web application for browsing, comparing, and managing gaming laptops, built with **PHP**, **MySQL (XAMPP)**, **HTML5**, and **CSS3** for the Web Programming (PWEB) practical exam.
@@ -22,6 +21,3 @@ nighttech/
 ├── proses_crud.php
 ├── edit.php
 └── style.css
-=======
-# NightTech
->>>>>>> f48b93022a2bf54a7957958c5ba92699a29ec434
